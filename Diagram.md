@@ -7,3 +7,5 @@ graph TD;
     B-->D;
     C-->D;
 ```
+
+[Link](wiki#aufgaben)
