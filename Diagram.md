@@ -8,4 +8,4 @@ graph TD;
     C-->D;
 ```
 
-[Link](wiki#aufgaben)
+[Link](wiki#welcome-to-the-test-wiki)
