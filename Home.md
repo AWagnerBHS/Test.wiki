@@ -2,4 +2,4 @@
 
 ## Aufgaben:
 
-- [ ] Beispielseiten erstellen
+- [X] Beispielseiten erstellen
