@@ -9,6 +9,7 @@ graph TD;
 ~~~
 
 
+[Link](.#welcome-to-the-test-wiki)
 ```mermaid
 gantt
         dateFormat  YYYY-MM-DD

@@ -1,3 +1,3 @@
-[Home](https://github.com/AWagnerBHS/Test/wiki)
+[Home](.)
 
-[Diagram](wiki/Diagram)
+[Diagram](Diagram)
